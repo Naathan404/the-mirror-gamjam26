@@ -781,6 +781,11 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &471109809 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5930210016567462683, guid: d15d7cdc7c07aeb4faecd07da00edf61, type: 3}
+  m_PrefabInstance: {fileID: 1214196956652546227}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &511358510
 GameObject:
   m_ObjectHideFlags: 0
@@ -5724,6 +5729,10 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0.20992099
       objectReference: {fileID: 0}
+    - target: {fileID: 423535024099347413, guid: 464d475a7f0834e4383d5ea276f9650c, type: 3}
+      propertyPath: _raycastBlocker
+      value: 
+      objectReference: {fileID: 471109809}
     - target: {fileID: 450253977266813739, guid: 464d475a7f0834e4383d5ea276f9650c, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0.31818184
